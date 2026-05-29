@@ -114,6 +114,19 @@ This project helped in understanding:
 * Enterprise email integration
 
 ---
+## Screenshots
+
+### S/MIME Encryption & Signing Process
+
+![S/MIME Encryption](screenshots/smime-encryption-process.png)
+
+### S/MIME Decryption & Signature Verification
+
+![S/MIME Verification](screenshots/smime-decryption-verification.png)
+
+### Encrypted Email Received in Gmail
+
+![S/MIME Email](screenshots/smime-email-received.png)
 
 ## Author
 
